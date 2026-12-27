@@ -1,0 +1,135 @@
+.chatWindow {
+    background-color: #212121;
+    height: 100vh;
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+/* navbar */
+
+.navbar {
+    width: 100%;
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar > span {
+    margin: 0 2rem;
+    font-size: 16px;
+}
+
+.userIconDiv {
+    margin: 0 2rem;
+}
+
+.userIcon {
+    background-color: #339cff;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* chat input */
+.chatInput {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 8px;
+}
+
+.inputBox {
+    width: calc(100% - 48px);
+    max-width: 700px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputBox input {
+    width: 100%;
+    height: 52px;
+    border: none;
+    background-color: #303030;
+    color: #ececec;
+    padding: 14px 58px 14px 18px;
+    font-size: 14px;
+    border-radius: 26px;
+}
+
+.inputBox input::placeholder {
+    color: #b4b4b4;
+}
+
+.inputBox input:focus {
+    outline: none;
+}
+
+#submit {
+    cursor: pointer;
+    height: 38px;
+    width: 38px;
+    border-radius: 50%;
+    font-size: 16px;
+    position: absolute;
+    right: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#submit i {
+    color: #ececec;
+}
+
+#submit:hover {
+    background: #454545;
+}
+
+.info {
+    height: 24px;
+    font-size: 11px;
+    margin: 7px 0 0;
+    color: #777;
+}
+
+/* dropdown css */
+
+.dropDown {
+    position: absolute;
+    top: 4rem;
+    right: 2rem;
+    width: 150px;
+
+    background-color: #323232;
+    padding: 0.3rem 0.5rem;
+    border-radius: 6px;
+    text-align: left;
+    z-index: 1000;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropDownItem {
+    font-size: 0.9rem;
+    margin: 0.3rem 0rem;
+    padding: 0.5rem 0.2rem;
+    cursor: pointer;
+}
+
+
+.dropDownItem:hover {
+    background-color: rgba(180, 180, 180, 0.1);
+    border-radius: 6px;
+}

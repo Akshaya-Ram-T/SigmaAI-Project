@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+    color: #ececec;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    overflow: hidden;
+}
+
+.app {
+    height: 100vh;
+    background-color: #212121;
+    display: flex;
+}
